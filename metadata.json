@@ -1,0 +1,6 @@
+{
+  "name": "Tuğla Kırma DX",
+  "description": "DX-Ball esintili, klavye ve ok tuşlarıyla oynanan klasik tuğla kırma arcade oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
